@@ -4,5 +4,3 @@ const line = "I replaced my dead plants with plastic ones and still water them f
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", line + "\n", "utf8");
-
-
